@@ -1,0 +1,7 @@
+# data.yaml
+path: ./dataset  # 현재 폴더 아래의 dataset 폴더를 기준점으로 잡음
+train: images    # dataset/images 폴더
+val: images      # dataset/images 폴더
+
+nc: 8
+names: ['bollard', 'kickboard', 'braille_block', 'crosswalk', 'traffic_light', 'person', 'vehicle', 'store_entrance']
